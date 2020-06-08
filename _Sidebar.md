@@ -1,6 +1,5 @@
 # Welcome to the Chubby Racoon team repo!
 
->Made possible  by: Rowin Ruizendaal, Mike Hovenier & Rosa Voogd
 
 ### **Design**
 
