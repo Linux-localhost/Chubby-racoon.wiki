@@ -1,15 +1,15 @@
 ### **Design**
 
-🎨 [Style Guide](https://github.com/Linux-localhost/Chubby-racoon/wiki/Style-Guide)
+*  🎨 [Style Guide](https://github.com/Linux-localhost/Chubby-racoon/wiki/Style-Guide)
 
-🖼️   Wireframes
+* 🖼️   Wireframes
 
 ### **Features**
 
- ⌨️ Register
+ * ⌨️ Register
 
-🗄️ Filter
+ * 🗄️ Filter
 
-👆 Swiping
+ * 👆 Swiping
 
 ### **Technology**
