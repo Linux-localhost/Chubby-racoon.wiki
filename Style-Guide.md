@@ -1,9 +1,11 @@
-Font: Montserrat and Roboto
+## Font:
+Monteserat for headers
+Robotofor paragraphs
 
-Colors: 
+## Colors: 
+![Screenshot 2020-06-09 at 16 45 20](https://user-images.githubusercontent.com/60507750/84162510-bfd9c300-aa70-11ea-9952-68b81b10226f.png)
 
-![Screenshot 2020-06-08 at 14 12 06](https://user-images.githubusercontent.com/60507750/84029032-099fac00-a992-11ea-954d-6b52a9910ff7.png)
 
-
-Icons: [Typicons](https://www.s-ings.com/typicons/)
+## Icons: 
+[Typicons](https://www.s-ings.com/typicons/)
 
