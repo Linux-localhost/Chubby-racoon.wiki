@@ -4,7 +4,7 @@
 
 * 🖼️   Wireframes
 
-*  Design choices 
+*  [Design Choices](https://github.com/Linux-localhost/Chubby-racoon/wiki/Design-Choices) 
 
 ### **Features**
 
