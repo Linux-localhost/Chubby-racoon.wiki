@@ -4,6 +4,8 @@
 
 * 🖼️   Wireframes
 
+*  Design choices 
+
 ### **Features**
 
  * ⌨️ Register
