@@ -1,10 +1,10 @@
 ### **Design**
 
-*  🎨 [Style Guide](https://github.com/Linux-localhost/Chubby-racoon/wiki/Style-Guide)
+* 🎨 [Style Guide](https://github.com/Linux-localhost/Chubby-racoon/wiki/Style-Guide)
 
 * 🖼️   Wireframes
 
-*  [Design Choices](https://github.com/Linux-localhost/Chubby-racoon/wiki/Design-Choices) 
+* 🤔 [Design Choices](https://github.com/Linux-localhost/Chubby-racoon/wiki/Design-Choices) 
 
 ### **Features**
 
