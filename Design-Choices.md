@@ -30,8 +30,8 @@ Our first ideas for our team project were colors like these:
 ![](https://cdn.discordapp.com/attachments/719504584653012996/719523173254692994/Screenshot_2020-06-08_at_14.08.01.png)
 
 
-We decide to start witch using the last one and see how it would look. The next day Mike send us some examples of how he used the colors on the log in page but we decided we found them to be a bit too muted. 
-So we decide to start looking for new ones again.
+We decide to start witch using the last one and see how it would look. The next day Mike send us some examples of how he used the colors on the log in page but we found them to be a bit too muted. 
+So we started looking for new ones again.
 
 ![](https://cdn.discordapp.com/attachments/719504584653012996/719920537408765962/unknown.png)
 ![Screenshot 2020-06-10 at 10 50 40](https://user-images.githubusercontent.com/60507750/84247341-4097ce00-ab08-11ea-9192-604a9d76918d.png)
