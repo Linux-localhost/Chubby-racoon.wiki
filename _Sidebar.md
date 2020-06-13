@@ -1,8 +1,14 @@
+ ### **Group**
+* 👨👨👩 [Introduction](https://github.com/Linux-localhost/Chubby-racoon/wiki/introduction)
+
+* 💬 [Communication](https://github.com/Linux-localhost/Chubby-racoon/wiki/communication)
+
+
 ### **Design**
 
 * 🎨 [Style Guide](https://github.com/Linux-localhost/Chubby-racoon/wiki/Style-Guide)
 
-* 🖼️   Wireframes
+* 🖼️ [Wireframes](https://github.com/Linux-localhost/Chubby-racoon/wiki/wireframes)
 
 * 🤔 [Design Choices](https://github.com/Linux-localhost/Chubby-racoon/wiki/Design-Choices) 
 
@@ -10,8 +16,21 @@
 
  * ⌨️ [Register | Login](https://github.com/Linux-localhost/Chubby-racoon/wiki/feature-register) 
 
- * 🗄️ Filter
+ * 🗄️ [Filter](https://github.com/Linux-localhost/Chubby-racoon/wiki/feature-filter) 
 
- * 👆 Swiping
+ * 👆 [Swiping](https://github.com/Linux-localhost/Chubby-racoon/wiki/feature-swipe) 
 
-### **Technology**
+### **Code standards**
+
+ * 💻 [Code standards](https://github.com/Linux-localhost/Chubby-racoon/wiki/Code-standards)
+
+ ### **Technology**
+
+ * 💼 [Database](https://github.com/Linux-localhost/Chubby-racoon/wiki/Database)
+
+ * 📘 [Templating](https://github.com/Linux-localhost/Chubby-racoon/wiki/Database)
+
+ * 🎁 [NPM packages](https://github.com/Linux-localhost/Chubby-racoon/wiki/npm-packages)
+
+ ### **Topics**
+        Soon
