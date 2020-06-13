@@ -8,7 +8,7 @@
 
 ### **Features**
 
- * ⌨️ Register
+ * ⌨️ [Register | Login](https://github.com/Linux-localhost/Chubby-racoon/wiki/feature-register) 
 
  * 🗄️ Filter
 
