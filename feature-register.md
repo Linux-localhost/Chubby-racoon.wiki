@@ -22,3 +22,5 @@ If an user is new to our website he/she is able to create an account within seco
  All of these fields are required.
 
  ![Register](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/register.png)
+
+  ![test](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/test.png)
