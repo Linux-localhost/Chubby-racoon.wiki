@@ -1,0 +1,68 @@
+## Password Hashing
+
+### The purpose of hashing
+
+Hashing passwords will protect it from attacks from inside, Hashing makes it a lot harder for someone to crack our passwords,
+for example : the string 'hey' becomes '$2b$10$rh8HVb2fHEXjZgyen17/Xe8qVOmvtdcgHQo6xc6hzvBu3rG1T7QAm'.
+
+### What hashing method do we use?
+
+As password hashing function we use 'bcrypt. bcrypt is a password-hashing function designed by [Niels Provos](https://en.wikipedia.org/wiki/Niels_Provos) and David Mazières, based on the Blowfish cipher and presented at USENIX in 1999. Besides incorporating a salt to protect against rainbow table attacks, bcrypt is an adaptive function: over time, the iteration count can be increased to make it slower, so it remains resistant to brute-force search attacks even with increasing computation power. The bcrypt function is the default password hash algorithm for OpenBSD and other systems including some Linux distributions such as SUSE Linux. There are implementations of bcrypt for C, C++, C#, Elixir, Go, Java, JavaScript, Perl, PHP, Python, Ruby, and other languages. 
+
+### How can we use bcrypt?
+
+#### install
+
+First we need to make sure that we follow the steps below:
+
+**NPM Install**
+```js
+npm install bcrypt
+```
+
+**Making global variables**
+```js
+const bcrypt = require('bcrypt');
+const saltRounds = 10;
+```
+
+**How to hash our passwords?**
+```js
+    const passwordHash = await bcrypt.hashSync(req.body.password, saltRounds);
+    const insertuser = await db.get().collection('user').insertOne({
+      'username': createUsername,
+      'password': passwordHash,
+      'email': createEmail,
+      'gender': '',
+      'age': Math.floor(Math.random() * 30) + 20,
+      'city': '',
+      'characteristics': [],
+      'picture': 'stock.png',
+      'likes': [],
+      'verified': false,
+    });
+```
+As we can see we use passwordHash as our variable to store it into our insert database query this allows us to Hash the giving plain text into a hashed one
+
+**How to compare passwords?**
+
+```js
+  const validate = await db.get().collection('user').findOne({email: username});
+  const compareSalt = await bcrypt.compare(password, validate.password);
+
+  if (!validate.verified) {
+    req.flash('error', 'incorrect or account not verified');
+    res.redirect('/inloggen');
+  } else if (compareSalt) {
+    req.session.user = validate;
+    req.session.save(function(err) {
+      res.redirect('/swipe');
+      return;
+    });
+  } else {
+    req.flash('error', 'incorrect or account not verified');
+    res.redirect('/inloggen');
+  }
+});
+```
+With bcrypt compare we can use the decryption method, bcypt will compare the hashed password and the plain text one that is filled in by the user.
