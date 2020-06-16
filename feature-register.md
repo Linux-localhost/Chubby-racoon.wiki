@@ -4,12 +4,6 @@
 
 > When I want to get a nice date, I want to be able to register on a dating platform so I can get to know new people that I could possibly go on a date with. I also want to be able to login to my account on any device & moment.
 
-## Login
-
-When the user visits the website, the first thing he or she sees is the index page. If the user already has an account he/she is able to login with their credentials.
-If the user is validated successfully he/she will be redirected to their profile.
-
-![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/login.png)
 
 ## Register
 
@@ -22,3 +16,19 @@ If a user is new to our website he/she is able to create an account within secon
  All of these fields are required.
 
  ![Register](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/register.png)
+
+ 
+ ## After a succesfull signup the user will recieve an email with hes/her activation token if the user hasn't clicked the url given in the mail the account is not activated but frozen so the user is not able to login yet:
+ ![Register](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/activate-account.png)
+
+
+
+
+
+## Login
+
+When the user visits the website, the first thing he or she sees is the index page. If the user already has an account he/she is able to login with their credentials.
+If the user is validated successfully he/she will be redirected to their profile.
+
+![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/login.png)
+
