@@ -28,7 +28,7 @@
 
  * 💼 [Database](https://github.com/Linux-localhost/Chubby-racoon/wiki/Database)
 
- * 📘 [Templating](https://github.com/Linux-localhost/Chubby-racoon/wiki/Database)
+ * 📘 [Templating](https://github.com/Linux-localhost/Chubby-racoon/wiki/templating)
 
  * 🎁 [NPM packages](https://github.com/Linux-localhost/Chubby-racoon/wiki/npm-packages)
 
