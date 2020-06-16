@@ -1,6 +1,6 @@
 ## our database:
 
-We decided to use Mongodb, MongoDB is a cross-platform document-oriented database program. MongoDB is a NoSQL database program, and it uses JSON-like documents. The main reason we are using MongoDB, is because you can make 1 free database, and it has server-side JavaScipt execution. This means that JavaScript can be used in queries, aggregation functions (such as MapReduce), and sent directly to the database to be executed. MongoDB also can be used serverless, which is also very handy.
+We decided to use MongoDB, MongoDB is a cross-platform document-oriented database program. MongoDB is a NoSQL database program, and it uses JSON-like documents. The main reason why we are using MongoDB is that MongoDB is a new concept within programming, so we were curious about it and decided to pick it, we also picked this because the lectures were based on MongoDB.
 
 
 ## our database structure:
@@ -22,7 +22,7 @@ We decided to use Mongodb, MongoDB is a cross-platform document-oriented databas
 
 ## Database access:
 
-We made a couple more users, within our mongodb organisation, with personal accounts every team member is able to use the database.
+We made a couple more users, within our MongoDB organization, with personal accounts every team member is able to use the database.
 
 
 
