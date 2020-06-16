@@ -20,6 +20,7 @@ If a user is new to our website he/she is able to create an account within secon
  
  After the user has successfully signed-up the user will receive an email with his/her activation token if the user hasn't clicked the URL given in the mail the account is not activated but frozen so the user is not able to log in
 yet:
+
  ![Register](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/activate-account.png)
 
 
