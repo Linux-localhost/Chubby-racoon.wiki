@@ -41,10 +41,11 @@ If the user forgot his/her password they are able to make a new password by the 
 
 ![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/reset-password.png)
 
-The user will receieve the following e-mail:
+The user will receive the following e-mail:
 
 ![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/reset-email.PNG)
 
 which will redirect them to:
+
 ![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/new-password.png)
 
