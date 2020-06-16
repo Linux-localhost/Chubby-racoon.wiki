@@ -191,7 +191,7 @@ So I whitelisted the Google fonts we are using.
 
 **referrerPolicy:** Because its sometimes pretty useful to know exactly where you are on the website by looking in to the browser bar, its not implemented in the project. Also I don't think this will help by a lot.  
 
-**xssFilter:** Coming soon...
+**xssFilter:** Coming soon....
 
 
 
