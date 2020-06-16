@@ -32,3 +32,17 @@ If the user is validated successfully he/she will be redirected to their profile
 
 ![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/login.png)
 
+
+## Reset passwords
+
+If the user forgot his/her password they are able to make a new password by the following process:
+
+![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/reset-password.png)
+
+The user will receieve the following e-mail:
+
+![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/reset-email.PNG)
+
+which will redirect them to:
+![login](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/new-password.png)
+
