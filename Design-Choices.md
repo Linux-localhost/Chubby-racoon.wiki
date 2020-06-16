@@ -1,7 +1,7 @@
 # Chubby-Racoon's design journey
 
 ## Fonts
-The base that we continued our dating app on was made by Rowin and already had some fonts that were being used. On our first day as a team we looked at what we wanted to keep and what we wanted to change as a team. The fonts that were in use were: Montserrat and Roboto 
+The base that we continued our dating app on was made by Rowin and already had some fonts that were being used. On our first day as a team, we looked at what we wanted to keep and what we wanted to change as a team. The fonts that were in use were: Montserrat and Roboto 
 
 ![font](https://user-images.githubusercontent.com/60507750/84245882-0299aa80-ab06-11ea-984e-41ca32b3bde5.png)
 
@@ -19,7 +19,7 @@ Rosa had more muted primary colors:
 
 ![color3](https://user-images.githubusercontent.com/60507750/84246567-185b9f80-ab07-11ea-8ba0-d89a84c30498.png)
 
-and Mike had lighter and eye catching colors:
+and Mike had lighter and eye-catching colors:
 
 ![color2](https://user-images.githubusercontent.com/60507750/84246570-18f43600-ab07-11ea-9410-7815bf52003e.png)
 
