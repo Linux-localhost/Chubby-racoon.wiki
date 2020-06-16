@@ -1,6 +1,6 @@
 # Register
 
-### Jobstory
+### Job story
 
 > When I want to get a nice date, I want to be able to register on a dating platform so I can get to know new people that I could possibly go on a date with. I also want to be able to login to my account on any device & moment.
 
@@ -13,7 +13,7 @@ If the user is validated successfully he/she will be redirected to their profile
 
 ## Register
 
-If an user is new to our website he/she is able to create an account within seconds, to register he/she will need to fill in the following details:
+If a user is new to our website he/she is able to create an account within seconds, to register he/she will need to fill in the following details:
  * Fullname
  * Email
  * Password
