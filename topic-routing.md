@@ -55,3 +55,22 @@ router.use('/', resetpassword);
 
 module.exports = router;
 ```
+
+inside each route file:
+
+```js
+const express = require('express');
+const router = express.Router();
+
+router.get('/', (req, res) => {
+  res.render('index.ejs');
+});
+
+module.exports = router;
+```
+
+Now we can connect our router to our app with:
+
+```js
+app.use(require('./routes/router'));
+```
