@@ -176,6 +176,7 @@ Its a type leak in your security of your webapplication. Because of this people 
 ## Included for my project. 
 
 These are the modules I included for my project and why:
+_I tried alot of them out, some weren't working or didn't seem to work, some of them worked but doesn't seem to be that useful in the end._
 
 **contentSecurityPolicy:** Because we are using some external recourses I want to inlcude a whitelist. 
 So I whitelisted the Google fonts we are using. 
