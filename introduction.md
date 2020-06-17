@@ -9,7 +9,7 @@ But this team is fun and helps me through some tedious stuff :)
 
 #### Mike
 
-Hello there, I'm Mike that besides liking goats also like to code HTML/CSS and hope once to switch the switch to be an expert. Currently, I'm a student from CMD and want to learn more from different CMD related topics. Databases and Javascript seem to be a struggle for me but slowly I think I can get there. Besides its hard and sometimes you need to work even more than 100%, I will do everything I can to reach my goal as an individual and team player. 
+Hello there, I'm Mike besides liking goats also like to code HTML/CSS and hope once to switch the switch to be an expert. Currently, I'm a student from CMD and want to learn more from different CMD related topics. Databases and Javascript seem to be a struggle for me but slowly I think I can get there. Besides its hard and sometimes you need to work even more than 100%, I will do everything I can to reach my goal as an individual and team player. 
 
 [Github](https://github.com/mikehov)
 
