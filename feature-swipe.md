@@ -13,7 +13,8 @@ If the user has an account and is verified, the person is allowed to use the swi
 * **Superlike:** Superlike does the exact same as a normal like, the feature doesn't really support the superlike yet (coming soon...).
 * **Like:** You can like a person, if they like you back its a match, if they don't there will be no match.
 
-![Swipe](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/swipe.png)
+<!-- ![Swipe](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/swipe.png) -->
+<img src="https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/swipe.png" width="200px" height="auto" alt="image swipe">
 
 If you have match, you will get a notification.
 
@@ -21,6 +22,7 @@ If you have match, you will get a notification.
 
 If two users like eachother, it's a match. The person that liked less will get send to the "match page". They can see the person who they match and also maybe type something to them to make a good first impression. You can leave the page by clicking on the cross left in the above.
 
-![Notification](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/match.png)
+<!-- ![Notification](https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/match.png) -->
+<img src="https://raw.githubusercontent.com/wiki/Linux-localhost/Chubby-racoon/images/match.png" width="200px" height="auto" alt="image match">
 
 
