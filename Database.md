@@ -18,7 +18,8 @@ We decided to use MongoDB, MongoDB is a cross-platform document-oriented databas
 | city              | string        | Amsterdam                  |
 | characteristics   | array         | 0:excited 1:happy 2:goddess|
 | picture           | string        | photo-Rowin.png            |
-| likes             | object        | userid: value              |
+| likes             | Array         | userid: value              |
+| dislikes          | Array         | userid: value              |
 | verified          | boolean       | true or false              |
 
 ## First login
