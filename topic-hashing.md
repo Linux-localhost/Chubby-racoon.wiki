@@ -66,3 +66,6 @@ As we can see we use passwordHash as our variable to store it into our insert da
 });
 ```
 With bcrypt compare we can use the decryption method, bcypt will compare the hashed password and the plain text one that is filled in by the user.
+
+## Sources
+Wikipedia contributors. (2020, June 13). Bcrypt. Retrieved 10 June 2020, from https://en.wikipedia.org/wiki/Bcrypt
