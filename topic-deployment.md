@@ -1,6 +1,6 @@
 # Deployment research
 
-I started out with watching this video by [The Coding Train](https://www.youtube.com/watch?v=Rz886HkV1j4&list=PLRqwX-V7Uu6YxDKpFzf_2D84p0cyk4T7X&index=20)about Web Application Deployment using either **Glitch** or **Heroku**. The video was very informative and explained the differences between the two deploy methods. 
+I started out with watching this video by [The Coding Train](https://www.youtube.com/watch?v=Rz886HkV1j4&list=PLRqwX-V7Uu6YxDKpFzf_2D84p0cyk4T7X&index=20) about Web Application Deployment using either **Glitch** or **Heroku**. The video was very informative and explained the differences between the two deploy methods. 
 
 Seeing how he used **Glitch** was pretty interesting. You could use Glitch as an in browser code editor, share your projects with others and it looks inviting too. It's very useful to start writing your project when you're just starting and then deploying it too.
 However, since we're working as a team of it would not be useful to code inside Glitch. 
