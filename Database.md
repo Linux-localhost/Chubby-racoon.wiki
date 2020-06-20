@@ -5,6 +5,8 @@ We decided to use MongoDB, MongoDB is a cross-platform document-oriented databas
 
 ## our database structure:
 
+## user
+
 | Tables            | type          | value                      |
 | -------------     |:-------------:| -----:                     |    
 | _id               | primary key   | auto-increment             |
@@ -18,6 +20,12 @@ We decided to use MongoDB, MongoDB is a cross-platform document-oriented databas
 | picture           | string        | photo-Rowin.png            |
 | likes             | object        | userid: value              |
 | verified          | boolean       | true or false              |
+
+## First login
+| Tables            | type          | value                      |
+| -------------     |:-------------:| -----:                     |    
+| _id               | primary key   | auto-increment             |
+| email             | string        | sample@gmail.com           |
 
 
 ## Database access:
