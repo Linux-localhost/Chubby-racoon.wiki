@@ -9,6 +9,17 @@ for example : the string 'hey' becomes '$2b$10$rh8HVb2fHEXjZgyen17/Xe8qVOmvtdcgH
 
 As password hashing function we use 'bcrypt. bcrypt is a password-hashing function designed by [Niels Provos](https://en.wikipedia.org/wiki/Niels_Provos) and David Mazières, based on the Blowfish cipher and presented at USENIX in 1999. Besides incorporating a salt to protect against rainbow table attacks, bcrypt is an adaptive function: over time, the iteration count can be increased to make it slower, so it remains resistant to brute-force search attacks even with increasing computation power. The bcrypt function is the default password hash algorithm for OpenBSD and other systems including some Linux distributions such as SUSE Linux. There are implementations of bcrypt for C, C++, C#, Elixir, Go, Java, JavaScript, Perl, PHP, Python, Ruby, and other languages. 
 
+
+## Diffent hashing tools:
+[bitcore-mnemonic](https://www.npmjs.com/package/bitcore-mnemonic)
+[cryptr](https://www.npmjs.com/package/cryptr)
+[niceware](https://www.npmjs.com/package/niceware)
+
+## Why bcrypt?
+
+While doing my resarch I found out that there were diffent tutorial video's/guides on the internet for bcrypt, the other ones were a but hard to understand or they had a complex guide on how to use it. So I picked bcrypt because it is easy to use and I could follow the guides for research.
+
+
 ### How can we use bcrypt?
 
 #### install
@@ -68,4 +79,5 @@ As we can see we use passwordHash as our variable to store it into our insert da
 With bcrypt compare we can use the decryption method, bcypt will compare the hashed password and the plain text one that is filled in by the user.
 
 ## Sources
+Vincent Lab. (2019, September 26). Hashing passwords in Node.js. Retrieved June 13, 2020, from https://www.youtube.com/watch?v=0vazJyRps3U
 Wikipedia contributors. (2020, June 13). Bcrypt. Retrieved 10 June 2020, from https://en.wikipedia.org/wiki/Bcrypt
