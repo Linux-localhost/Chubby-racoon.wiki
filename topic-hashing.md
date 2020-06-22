@@ -12,12 +12,14 @@ As password hashing function we use 'bcrypt. bcrypt is a password-hashing functi
 
 ## Diffent hashing tools:
 [bitcore-mnemonic](https://www.npmjs.com/package/bitcore-mnemonic)
+
 [cryptr](https://www.npmjs.com/package/cryptr)
+
 [niceware](https://www.npmjs.com/package/niceware)
 
 ## Why bcrypt?
 
-While doing my resarch I found out that there were diffent tutorial video's/guides on the internet for bcrypt, the other ones were a but hard to understand or they had a complex guide on how to use it. So I picked bcrypt because it is easy to use and I could follow the guides for research.
+While doing my research I found out that there were different tutorial videos's/guides on the internet for bcrypt, the other ones were a bit hard to understand or they had a complex guide on how to use it. So I picked bcrypt because it is easy to use and I could follow the guides for research.
 
 
 ### How can we use bcrypt?
