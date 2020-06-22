@@ -82,4 +82,5 @@ With bcrypt compare we can use the decryption method, bcypt will compare the has
 
 ## Sources
 Vincent Lab. (2019, September 26). Hashing passwords in Node.js. Retrieved June 13, 2020, from https://www.youtube.com/watch?v=0vazJyRps3U
+
 Wikipedia contributors. (2020, June 13). Bcrypt. Retrieved 10 June 2020, from https://en.wikipedia.org/wiki/Bcrypt
