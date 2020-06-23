@@ -169,6 +169,10 @@ app.use(helmet.xssFilter());
 ```
 It will try to block the XSS. On every browser these defaults are different. 
 
+## How to test
+How I tested the modules is trying to `console.log` the code. So for example: `console.log(app.use(helmet.frameguard()));`. It should say that it's true if it's being used, it will say false if it doesn't. 
+
+For testing, I also added the extension _wappalyzer_, with the extension you can see what the framework of the website is. You want this to be hidden cause you don't want people to know which framework you are using. Also I tested the site on [Postwoman](https://postwoman.io/ "Postwoman website").
 
 ## What is XSS
 Its a type leak in your security of your webapplication. Because of this people can get acess of information that should not be able to get. It's called Cross-site scripting, XSS for shot. Not CSS because of the confusing with Cascading Style Sheet. So what people hackers can do is get acess to your email, send fake emails to let you do things and whoala.  
@@ -183,14 +187,14 @@ So I whitelisted the Google fonts we are using.
 
 **dnsPrefetchControl:** Because most browsers don't do DNS prefetching so most browsers will just ignore this header. Doesn't seem to be necessary then. 
 
-**expectCt:** Nope
+**expectCt:** Doesn't seem to be that relevant for the project. 
 
-**frameGuard:** Because the project isn't using iframes and don't want to get by clickjacked, frameGuard is implemented in the project. You don't to click on the like button and getting clickedjacked. 
+**frameGuard:** Because the project isn't using iframes and don't want to get by clickjacked, frameGuard is implemented in the project. You don't to click on the like button and getting clickedjacked. I tested this by console.logging: `console.log(app.use(helmet.frameguard()));`. It stated true so it should work, I also tried to test it by implementing an iframe.
 
 **Demonstration:**
 ![Example TheRelationShip](images/helmet-frameguard.png "Example TheRelationShip")
 
-**hidePowerdBy:** Its a pretty simple implementation and also it can do the trick against a hacker that tries to attack your website. 
+**hidePowerdBy:** Its a pretty simple implementation and also it can do the trick against a hacker that tries to attack your website. I tested this is by console.loggging: `console.log(app.disable('x-powered-by'));`.
 
 **hsts:** Because its very easy to implement and it can give users more trust in the website, Its implemented in the project.
 
@@ -198,7 +202,7 @@ So I whitelisted the Google fonts we are using.
 
 **noSniff:** The project isn't really using sources from the server, only the paths but not the files. So I don't think its necessary to implement in the project.
 
-**premittedCrossDomainPolicies:** Coming soon...
+**premittedCrossDomainPolicies:** Doesn't seem to be that relevant for the project.
 
 **referrerPolicy:** Because its sometimes pretty useful to know exactly where you are on the website by looking in to the browser bar, its not implemented in the project. Also I don't think this will help by a lot.  
 
@@ -219,7 +223,6 @@ Hahn, E. (n.d.). helmetjs/helmet. Retrieved June 14, 2020, from https://github.c
 It, F. (2012, May 8). MIME Sniffing: feature or vulnerability? Retrieved June 15, 2020, from https://blog.fox-it.com/2012/05/08/mime-sniffing-feature-or-vulnerability/
 
 Jackson, B. (2016, September 16). What is the Difference Between HTTP and HTTPS? Retrieved June 15, 2020, from https://www.keycdn.com/blog/difference-between-http-and-https#:%7E:text=HTTP%20is%20unsecured%20while%20HTTPS,is%20signed%20by%20a%20CA.
-
 
 Wikipedia contributors. (2020a, April 20). Clickjacking. Retrieved June 15, 2020, from https://en.wikipedia.org/wiki/Clickjacking
 
