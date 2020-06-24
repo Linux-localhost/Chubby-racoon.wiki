@@ -38,6 +38,9 @@ npm install bcrypt
 const bcrypt = require('bcrypt');
 const saltRounds = 10;
 ```
+### what is saltrounds?
+
+With "salt round" they actually mean the cost factor. The cost factor controls how much time is needed to calculate a single BCrypt hash. The higher the cost factor, the more hashing rounds are done. Increasing the cost factor by 1 doubles the necessary time. The more time is necessary, the more difficult is brute-forcing. 
 
 **How to hash our passwords?**
 ```js
@@ -81,6 +84,8 @@ As we can see we use passwordHash as our variable to store it into our insert da
 With bcrypt compare we can use the decryption method, bcypt will compare the hashed password and the plain text one that is filled in by the user.
 
 ## Sources
+What are Salt Rounds and how are Salts stored in Bcrypt? (2017, 11 oktober). Stack Overflow. https://stackoverflow.com/questions/46693430/what-are-salt-rounds-and-how-are-salts-stored-in-bcrypt
+
 Vincent Lab. (2019, September 26). Hashing passwords in Node.js. Retrieved June 13, 2020, from https://www.youtube.com/watch?v=0vazJyRps3U
 
 Wikipedia contributors. (2020, June 13). Bcrypt. Retrieved 10 June 2020, from https://en.wikipedia.org/wiki/Bcrypt
