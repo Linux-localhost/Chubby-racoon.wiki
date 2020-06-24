@@ -10,6 +10,8 @@ for example : the string 'hey' becomes '$2b$10$rh8HVb2fHEXjZgyen17/Xe8qVOmvtdcgH
 
 [cryptr](https://www.npmjs.com/package/cryptr)
 
+[crypto-js](https://www.npmjs.com/package/crypto-js)
+
 [bcrypt](https://www.npmjs.com/package/bcrypt)
 
 
@@ -104,6 +106,59 @@ console.log(decryptedString); // bacon
 ```
 Note:
 > DO NOT USE THIS MODULE FOR ENCRYPTING PASSWORDS! Passwords should be a one way hash. Use bcrypt for that.
+
+
+## crypto-js
+
+## install
+
+```
+NPM install crypto-js
+```
+Encryption:
+
+```js
+var CryptoJS = require("crypto-js");
+ 
+// Encrypt
+var ciphertext = CryptoJS.AES.encrypt('my message', 'secret key 123').toString();
+```
+
+Decryption:
+
+```js
+var bytes  = CryptoJS.AES.decrypt(ciphertext, 'secret key 123');
+var originalText = bytes.toString(CryptoJS.enc.Utf8);
+```
+
+Object encryption:
+
+```js
+var data = [{id: 1}, {id: 2}]
+ 
+// Encrypt
+var ciphertext = CryptoJS.AES.encrypt(JSON.stringify(data), 'secret key 123').toString();
+ 
+// Decrypt
+var bytes  = CryptoJS.AES.decrypt(ciphertext, 'secret key 123');
+var decryptedData = JSON.parse(bytes.toString(CryptoJS.enc.Utf8));
+ 
+console.log(decryptedData); // [{id: 1}, {id: 2}]
+```
+
+Diffrent modules to encrypt:
+
+* crypto-js/md5
+* crypto-js/sha1
+* crypto-js/sha256
+* crypto-js/sha224
+* crypto-js/sha512
+* crypto-js/sha384
+* crypto-js/sha3
+* crypto-js/ripemd160
+
+For a full list you can visit [This page](https://www.npmjs.com/package/crypto-js) 
+
 
 ### What hashing method do we use?
 
