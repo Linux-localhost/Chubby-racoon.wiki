@@ -3,7 +3,7 @@
 ### The purpose of hashing
 
 Hashing passwords will protect it from attacks from inside, Hashing makes it a lot harder for someone to crack our passwords,
-for example : the string 'hey' becomes '$2b$10$rh8HVb2fHEXjZgyen17/Xe8qVOmvtdcgHQo6xc6hzvBu3rG1T7QAm'.
+for example, the string 'hey' becomes '$2b$10$rh8HVb2fHEXjZgyen17/Xe8qVOmvtdcgHQo6xc6hzvBu3rG1T7QAm'.
 
 ## Diffent hashing tools:
 [scrypt](https://www.npmjs.com/package/scrypt)
@@ -45,7 +45,7 @@ var kdfResult = scrypt.kdfSync(key, scryptParameters); //should be wrapped in tr
 console.log("Synchronous result: "+kdfResult.toString("hex"));
 ```
 
-VerifyKdf
+VerifyKdf:
 
 ```js
 var kdfResult = scrypt.kdfSync("password", scryptParameters);
@@ -71,11 +71,11 @@ console.log(result.toString("hex"));
 * paramsObject - [REQUIRED] - parameters to control scrypt hashing (see params above).
 * output_length - [REQUIRED] - the length of the resulting hashed output.
 * salt - [REQUIRED] - a string (or buffer) used for salt. The string (or buffer) can be empty.
-* callback_function - [OPTIONAL] - not applicable to synchronous function. If present in async function, then it will be treated as a normal async callback. If not present, * a Promise will be returned if ES6 promises are available. If not present and ES6 promises are not present, a SyntaxError will be thrown.
+* callback_function - [OPTIONAL] - not applicable to synchronous function. If present in an async function, then it will be treated as a normal async callback. If not present, * a Promise will be returned if ES6 promises are available. If not present and ES6 promises are not present, a SyntaxError will be thrown.
 ```
 
 ### Why use scypt?
-This is is quote taken from a comment in hacker news:
+This is is a quote taken from a comment in hacker news:
 
 > Passwords hashed with scrypt with sufficiently-high strength values (there are 3 tweakable input numbers) are fundamentally impervious to being cracked. I use the word "fundamental" in the literal sense, here; even if you had the resources of a large country, you would not be able to design any hardware (whether it be GPU hardware, custom-designed hardware, or otherwise) which could crack these hashes. Ever. (For sufficiently-small definitions of "ever". At the very least "within your lifetime"; probably far longer.)
 
@@ -105,7 +105,7 @@ console.log(encryptedString); // e7b75a472b65bc4a42e7b3f78833a4d00040beba796062b
 console.log(decryptedString); // bacon
 ```
 Note:
-> DO NOT USE THIS MODULE FOR ENCRYPTING PASSWORDS! Passwords should be a one way hash. Use bcrypt for that.
+> DO NOT USE THIS MODULE FOR ENCRYPTING PASSWORDS! Passwords should be a one-way hash. Use bcrypt for that.
 
 
 ## crypto-js
@@ -157,7 +157,7 @@ Diffrent modules to encrypt:
 * crypto-js/sha3
 * crypto-js/ripemd160
 
-For a full list you can visit [This page](https://www.npmjs.com/package/crypto-js) 
+For a full list, you can visit [This page](https://www.npmjs.com/package/crypto-js) 
 
 
 ### What hashing method do we use?
@@ -166,14 +166,14 @@ As password hashing function we use 'bcrypt. bcrypt is a password-hashing functi
 
 ## Why bcrypt?
 
-While doing my research I found out that there were different tutorial videos's/guides on the internet for bcrypt, the other ones were a bit hard to understand or they had a complex guide on how to use it. So I picked bcrypt because it is easy to use and I could follow the guides for research.
+While doing my research I found out that there were different tutorial videos s/guides on the internet for bcrypt, the other ones were a bit hard to understand or they had a complex guide on how to use it. So I picked bcrypt because it is easy to use and I could follow the guides for research.
 
 
 ### How can we use bcrypt?
 
 #### install
 
-First we need to make sure that we follow the steps below:
+First, we need to make sure that we follow the steps below:
 
 **NPM Install**
 ```js
@@ -187,7 +187,7 @@ const saltRounds = 10;
 ```
 ### what is saltrounds?
 
-With "salt round" they actually mean the cost factor. The cost factor controls how much time is needed to calculate a single BCrypt hash. The higher the cost factor, the more hashing rounds are done. Increasing the cost factor by 1 doubles the necessary time. The more time is necessary, the more difficult is brute-forcing.
+With "salt round" they actually mean the cost factor. The cost factor controls how much time is needed to calculate a single BCrypt hash. The higher the cost factor, the more hashing rounds are done. Increasing the cost factor by 1 double the necessary time. The more time is necessary, the more difficult is brute-forcing.
 ```
 rounds=8 : ~40 hashes/sec
 rounds=9 : ~20 hashes/sec
@@ -216,7 +216,7 @@ rounds=31: 2-3 days/hash
       'verified': false,
     });
 ```
-As we can see we use passwordHash as our variable to store it into our insert database query this allows us to Hash the giving plain text into a hashed one
+As we can see we use password hash as our variable to store it into our insert database query this allows us to Hash the giving plain text into a hashed one
 
 **How to compare passwords?**
 
@@ -242,7 +242,7 @@ As we can see we use passwordHash as our variable to store it into our insert da
 With bcrypt compare we can use the decryption method, bcypt will compare the hashed password and the plain text one that is filled in by the user.
 
 ## Sources
-What are Salt Rounds and how are Salts stored in Bcrypt? (2017, 11 oktober). Stack Overflow. https://stackoverflow.com/questions/46693430/what-are-salt-rounds-and-how-are-salts-stored-in-bcrypt
+What are Salt Rounds and how are Salts stored in Bcrypt? (2017, 11 October). Stack Overflow. https://stackoverflow.com/questions/46693430/what-are-salt-rounds-and-how-are-salts-stored-in-bcrypt
 
 Vincent Lab. (2019, September 26). Hashing passwords in Node.js. Retrieved June 13, 2020, from https://www.youtube.com/watch?v=0vazJyRps3U
 
