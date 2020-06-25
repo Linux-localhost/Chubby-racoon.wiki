@@ -184,3 +184,7 @@ Name: Jim
 Age: 37
 Email: jim@example.com
 ```
+
+## Sources
+
+Hibbard, J. (2020, June 17). Understanding module.exports and exports in Node.js. Retrieved June 25, 2020, from https://www.sitepoint.com/understanding-module-exports-exports-node-js/

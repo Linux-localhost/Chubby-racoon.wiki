@@ -242,8 +242,17 @@ As we can see we use password hash as our variable to store it into our insert d
 With bcrypt compare we can use the decryption method, bcypt will compare the hashed password and the plain text one that is filled in by the user.
 
 ## Sources
-What are Salt Rounds and how are Salts stored in Bcrypt? (2017, 11 October). Stack Overflow. https://stackoverflow.com/questions/46693430/what-are-salt-rounds-and-how-are-salts-stored-in-bcrypt
 
-Vincent Lab. (2019, September 26). Hashing passwords in Node.js. Retrieved June 13, 2020, from https://www.youtube.com/watch?v=0vazJyRps3U
+cryptr, cryptr. (2020, April 2). npm: cryptr. Retrieved June 25, 2020, from https://www.npmjs.com/package/cryptr
 
-Wikipedia contributors. (2020, June 13). Bcrypt. Retrieved 10 June 2020, from https://en.wikipedia.org/wiki/Bcrypt
+npm: crypto-js. (2020, February 12). Retrieved June 25, 2020, from https://www.npmjs.com/package/crypto-js
+
+npm: scrypt. (2016, May 1). Retrieved June 25, 2020, from https://www.npmjs.com/package/scrypt
+
+Vincent Lab. (2019, September 26). Hashing passwords in Node.js. Retrieved June 25, 2020, from https://www.youtube.com/watch?v=0vazJyRps3U
+
+What are Salt Rounds and how are Salts stored in Bcrypt? (2017, October 11). Retrieved June 25, 2020, from https://stackoverflow.com/questions/46693430/what-are-salt-rounds-and-how-are-salts-stored-in-bcrypt
+
+Wikipedia contributors. (2020a, June 13). Bcrypt. Retrieved June 25, 2020, from https://en.wikipedia.org/wiki/Bcrypt
+
+Wikipedia contributors. (2020b, June 15). Key derivation function. Retrieved June 25, 2020, from https://en.wikipedia.org/wiki/Key_derivation_function
