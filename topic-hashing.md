@@ -166,7 +166,7 @@ As password hashing function we use 'bcrypt. bcrypt is a password-hashing functi
 
 ## Why bcrypt?
 
-While doing my research I found out that there were different tutorial videos s/guides on the internet for bcrypt, the other ones were a bit hard to understand or they had a complex guide on how to use it. So I picked bcrypt because it is easy to use and I could follow the guides for research.
+While doing my research I found out that there were different tutorial videos s/guides on the internet for bcrypt, the other ones were a bit hard to understand or they had a complex guide on how to use it. So I picked bcrypt because it is easy to use and I could follow the guides for research. Scypt is a safe hashing method but really complex with KDF, this implementation would require more research and our app is safer with just bcrypt.
 
 
 ### How can we use bcrypt?
